@@ -1,11 +1,9 @@
-
 const form = document.getElementById("contact");
 const nameInput = document.getElementById("name");
 const feedback = document.getElementById("feedback");
 
 form.addEventListener("submit", function(event){
     event.preventDefault();
-
     const value = nameInput.value.trim();
     let message; 
     if (value.length < 3 || value.length > 20) {
@@ -14,13 +12,10 @@ form.addEventListener("submit", function(event){
     } else {
         message = "Accepted.";
         feedback.className = "success";
-
     }
-
     feedback.textContent = message; 
 });
 
-const contact = document.getElementById("contact")
 const toggle = document.getElementById("toggle")
 
 function togglecontact(form) {
@@ -36,7 +31,6 @@ function toggledark() {
 }
 
 theme.addEventListener("click", toggledark);
-
 
 const projects = [
     {title: "Project 1", description: "This project demonstrates a basic website layout with a navigation bar, header, paragraph, and footer.", image: "images/project1.jpg", alt:"Website with a white background and simple structure.", width: 400, height: 400},
@@ -64,11 +58,9 @@ parsed.forEach((project) => {
     const description = document.createElement("p");
     description.textContent = project.description;
 
-
     card.appendChild(image);
     card.appendChild(title);
     card.appendChild(description);
-
     projectgrid.appendChild(card);
 });
 
