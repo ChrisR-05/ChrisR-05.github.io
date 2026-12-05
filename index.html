@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src ="script.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Christopher Ruiz's profolio showing his skills in HTML, CSS, and JavaScript.">
+    <title>Christopher Ruiz Portfolio</title>
+</head>
+<body>
+
+<header>
+    <div class="flex-navigation">
+        <nav class="desktop-navigation">
+            <a href="#home">Home</a>
+            <a href="#about-me">About Me</a>
+            <a href="#skill-table">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact-form">Contact</a>
+        </nav>
+        <details class="mobile-menu">
+            <summary>= Menu</summary>
+            <nav id="navigation">
+                <a href="#home">Home</a>
+                <a href="#about-me">About Me</a>
+                <a href="#skill-table">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact-form">Contact</a>
+            </nav>
+        </details>
+    </div>
+</header>
+
+<main id="home">
+    <section class="hero">
+        <h1 id="about-me">About Me</h1>
+        <p>My name is Christopher Ruiz and I am a junior at FIU. My major is Information Technology and I like to watch movies and play videogames. COP3835 has taught me the fundimentals of building the front end of a webpage. Using HTML, CSS, and Javascript I have learned what proper webdesign looks like and I hope I am able to show that through my personal portfolio. </p>
+        <img src="images/profile.jpg" alt="Man with short hair and glasses smiling." width="400" height="400"/>
+        <button id="call-action"><a href="#projects">View Projects</a></button>
+    </section>
+
+    <section id="skill-table">
+    <h2>My Skills</h2>
+    <p>This is a list of my skills developed through class and how proficient I am in each of them:</p>
+    <div class="table">
+      <table>
+        <tr id="row-one"><th>Skill</th><th>Proficiency</th></tr>
+        <tr><th>HTML</th><th>Beginner</th></tr>
+        <tr><th>CSS</th><th>Beginner</th></tr>
+        <tr><th>JavaScript</th><th>Beginner</th></tr>
+      </table>
+    </div>
+    </section>
+    
+    <section id="projects">
+        <div class="project-heading">
+        <h3>My Projects</h3>
+        <p>Here are some of the projects I've worked on:</p>
+        </div>
+    <div class="project-grid">
+        
+    </div>      
+    </section>
+
+    <section id="contact-form">
+        <div class="contact-text">
+        <h4>Contact Me</h4>
+        <p>Feel free to contact me if you have any questions!</p>
+        <button id="toggle">Show/Hide Contact form</button>
+        </div>
+        <form id="contact">
+            <label for="name">Name: <input id="name" type="text"></label><br><br>
+            <label for="email">Email: <input id="email" type="email" placeholder="name@example.com" required></label><br><br>
+            <label for="message">Message: <textarea id="message" placeholder="Enter your message" minlength="1" maxlength="250" required></textarea></label><br><br>
+            <label for="date">Date: <input id="date" type="date"></label><br><br>
+            <p>Which project would you like to discuss?</p>
+            <label><input type ="radio" name="plan"> 1</label>
+            <label><input type ="radio" name="plan"> 2</label>
+            <label><input type ="radio" name="plan"> 3</label>
+            <label><input type ="radio" name="plan"> none</label><br><br>
+            <label for="frequency">Did you enjoy my website?</label>
+            <select id="frequency"><option>Yes</option><option>No</option></select>
+            <button id="submit-button" type="submit">Submit</button>
+            <p id="feedback"></p>
+        </form>
+    </section>
+</main>
+
+<footer>
+<p>2026 Christopher Ruiz rights reserved</p>
+<button id="theme">Toggle Dark Mode</button>
+</footer>
+</body>
+</html>
